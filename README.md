@@ -2,7 +2,7 @@
 
 最短コスト・最小手戻りで人物の頭部3Dモデルを制作し、ベースカラー作成から Shader Editor での質感構築までを行うためのワークフロー／ログです。
 ### 完成イメージ
-<img src="assets/renders/rendering-03.png" alt="完成イメージ" width="480" />
+<img src="assets/renders/rendering-03.png" alt="完成イメージ" width="480" /><img src="assets/renders/rendering-04.png" alt="完成イメージ" width="480" />
 
 ## 1. 推奨アドオンと注意点
 
