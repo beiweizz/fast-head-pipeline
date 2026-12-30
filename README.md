@@ -33,7 +33,7 @@
 3. **UV > Export UV Layout** で出力した画像と、テクスチャペイントで得た画像の2つを Photoshop 等のレイヤー機能で合成し、最終的な画像を **Shader Editor** のベースカラーマップ（`Image Texture`）として使用する。
 
 ## 5. Shader Editor での質感構築
-
+  <img src="assets/renders/ShaderEditor.png" alt="Shader Editor" width="50%" />
 色味を起点に、ツヤ（`Roughness`）と肌内部の透け感（`Subsurface`）を決め、微細なキメ（`Noise Texture` + `Bump` / `Normal Map`）を重ねてリアル寄りの肌質に仕上げる。
 
 - **主な使用・検討ノード**
