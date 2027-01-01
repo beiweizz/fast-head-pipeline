@@ -22,7 +22,7 @@
    <img src="assets/renders/Front.jpg" alt="人物写真" width="50%" />
 2. Blender の **Object Mode > Add > Image > Reference** から参照画像を取り込む。
 3. 以下のトポロジーの流れを意識してリトポロジーを進める。
-   <img src="assets/renders/Topology.png" alt="トポロジー" width="50%" />
+   <img src="assets/renders/Topology.png" alt="トポロジー" width="50%" /><img src="assets/renders/HAliceTopology.png" alt="トポロジー" width="50%" />
    1. **基本ループ**: 目・口・鼻の穴を囲むエッジループ
    2. **アイマスク状の流れ**: 眉 → コメカミ → 目の下を通り、鼻へつながる流れ
    3. **表情筋の流れ**: 口角上部からコメカミ方向へ抜ける流れ（笑顔を作る筋肉を意識）
